@@ -1,0 +1,43 @@
+{
+  "model_name": "Random Forest Regressor",
+  "feature_columns": [
+    "vehicle_type_encoded",
+    "battery_capacity_kwh",
+    "current_battery_pct",
+    "target_battery_pct",
+    "charger_power_kw",
+    "electricity_price"
+  ],
+  "target_columns": [
+    "charging_cost",
+    "charging_duration_hours",
+    "energy_required_kwh"
+  ],
+  "vehicle_types": [
+    "Bike",
+    "Bus",
+    "Car"
+  ],
+  "metrics": {
+    "charging_cost": {
+      "mae": 33.3025,
+      "rmse": 62.0866,
+      "r2": 0.9879
+    },
+    "charging_duration_hours": {
+      "mae": 0.4445,
+      "rmse": 1.0369,
+      "r2": 0.9878
+    },
+    "energy_required_kwh": {
+      "mae": 1.8799,
+      "rmse": 3.3296,
+      "r2": 0.9961
+    }
+  },
+  "overall": {
+    "mae": 11.8756,
+    "rmse": 22.151,
+    "r2": 0.9906
+  }
+}

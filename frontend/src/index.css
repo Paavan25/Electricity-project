@@ -1,0 +1,12 @@
+@import "tailwindcss";
+.input{
+
+@apply w-full border rounded-xl p-3 my-2;
+
+}
+
+label{
+
+@apply font-semibold text-gray-700;
+
+}

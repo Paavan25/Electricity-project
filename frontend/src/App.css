@@ -1,0 +1,68 @@
+body{
+    background:#eef5ff;
+    font-family:Arial, sans-serif;
+}
+
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    margin:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px #aaa;
+
+}
+
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+input,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border-radius:10px;
+
+}
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#0066ff;
+
+    color:white;
+
+    border-radius:10px;
+
+}
+
+
+h1{
+    text-align:center;
+}
